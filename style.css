@@ -1,0 +1,28 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+#main-image {
+    margin-bottom: 20px;
+}
+
+#main-image img {
+    width: 600px;
+    height: 400px;
+    border: 2px solid #333;
+}
+
+#thumbnail-gallery img {
+    width: 80px;
+    height: 80px;
+    margin: 5px;
+    cursor: pointer;
+    border: 2px solid transparent;
+}
+
+/* Style for when an element is focused (good for accessibility) */
+#thumbnail-gallery img:focus {
+    border: 2px solid blue;
+    outline: none; /* Remove default browser outline */
+}

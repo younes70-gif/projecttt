@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Accessible Photo Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="initGallery()">
+
+    <header>
+        <h1>Accessible Photo Gallery</h1>
+    </header>
+
+    <div id="main-image">
+        <img id="display-img" src="images/placeholder.jpg" alt="A gray image showing where the selected photo will appear.">
+    </div>
+
+    <div id="thumbnail-gallery">
+        <img src="images/1.jpg" alt="hi i'm img1." id="thumb1"
+            onmouseover="displayImage(this)" onmouseleave="resetImage()"
+            onfocus="displayImage(this)" onblur="resetImage()">
+
+        <img src="images/2.jpg" alt="hi i'm img2." id="thumb2"
+            onmouseover="displayImage(this)" onmouseleave="resetImage()"
+            onfocus="displayImage(this)" onblur="resetImage()">
+
+        <img src="images/3.jpg" alt="hi i'm img3." id="thumb3"
+            onmouseover="displayImage(this)" onmouseleave="resetImage()"
+            onfocus="displayImage(this)" onblur="resetImage()">
+
+        <img src="images/4.png" alt="hi i'm img4." id="thumb4"
+            onmouseover="displayImage(this)" onmouseleave="resetImage()"
+            onfocus="displayImage(this)" onblur="resetImage()">
+
+        <img src="images/5.png" alt="hi i'm img5." id="thumb5"
+            onmouseover="displayImage(this)" onmouseleave="resetImage()"
+            onfocus="displayImage(this)" onblur="resetImage()">
+
+        <img src="images/6.jpg" alt="hi i'm img6." id="thumb6"
+            onmouseover="displayImage(this)" onmouseleave="resetImage()"
+            onfocus="displayImage(this)" onblur="resetImage()">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
